@@ -146,7 +146,7 @@
    <!-- <a href="https://wa.me/5210000000000?text=Hola!%20Quisiera%20hacer%20un%20pedido%20" target="_blank" class="btn">
         ORDENAR POR WHATSAPP
     </a>-->
-     <button class="btn-primary" onclick="orderWhatsAppDirect()">Ordenar por WhatsApp 📲</button>
+     <button class="btn-primary" onclick="orderWhatsAppNon()">Ordenar por WhatsApp 📲</button>
 
     <div class="social-icons">
         <a href="https://www.tiktok.com/@wrestlingburgers" target="_blank" rel="noopener" aria-label="TikTok">
@@ -395,6 +395,11 @@
     function removeFromCart(index) {
         cart.splice(index, 1);
         updateCartUI();
+    }
+     function orderWhatsAppNon() {
+       // const activeIngredients = getActiveIngredients();
+        let message = `Hola! Quisiera realizar un pedido: %0A` ;
+        window.open(`https://wa.me/${phoneNumber}?text=${message}`, '_blank');
     }
 
     function checkoutWhatsApp() {
